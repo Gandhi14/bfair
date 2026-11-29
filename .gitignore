@@ -1,0 +1,16 @@
+# data are not distributed
+data/
+*.xlsx
+final_hdma_csv*
+CenPop2020_*.txt
+# run outputs
+output*/
+figures_maps/
+*.rds
+*.pdf
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+!bfair_maps/tests/fake_sqf.xlsx
