@@ -1,7 +1,7 @@
 # B-Fair: Bayesian spatial individual fairness
 
-Code for the PhD thesis *Bayesian Spatial Individual Fairness* (Gandhi Jafta,
-University of Pretoria). B-Fair audits whether people who are comparable on
+Code and papers for the PhD thesis *Bayesian individual spatial fairness* (Gandhi
+Jafta, University of Pretoria). B-Fair audits whether people who are comparable on
 merit are treated differently according to the protected composition of the
 place where they are. It does this with a directional disparity functional on a
 merit peer graph, a protected-context surface estimated by SPDE-INLA, and
@@ -14,6 +14,7 @@ calibration against a declared fair world.
 | `bfair_sqf/` | Chapter 7, Appendix D | Audit of NYPD stops (frisk, search, physical force), 2025, with a multinomial-context variant |
 | `bfair_maps/` | Chapter 7, Appendices C–D | Map figures for both audits and one simulated city |
 | `ch4_figures/` | Chapter 4 (earlier drafts) | Geostatistics illustrations for South Africa |
+| `papers/` | Chapters 5–6, research outputs | Submitted versions of the three papers from the thesis |
 
 Each folder has its own README with run instructions.
 
