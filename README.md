@@ -63,3 +63,7 @@ with j = floor(M alpha) + 1. The code computes j in integer arithmetic
 form, `ceiling(M * (1 - q_tail))`. Under rounding this returns the same j at
 q_tail = 0.95, the only value used, so every T_dec and every decision is
 unchanged (Appendix B).
+
+## Licence
+
+MIT; see `LICENSE`.
